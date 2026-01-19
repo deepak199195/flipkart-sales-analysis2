@@ -1,0 +1,1001 @@
+order_id,order_date,product_category,product_name,city,price,order_status
+ORD00001,2024-11-08,Books,Comics,Mumbai,44826,Delivered
+ORD00002,2024-05-28,Grocery,Rice,Hyderabad,6062,Returned
+ORD00003,2024-12-23,Fashion,Jeans,Delhi,70232,Cancelled
+ORD00004,2024-02-04,Books,Notebook,Pune,40384,Returned
+ORD00005,2024-05-14,Home,Curtains,Pune,66796,Delivered
+ORD00006,2024-10-02,Home,Bed Sheet,Hyderabad,27283,Cancelled
+ORD00007,2024-05-25,Grocery,Snacks,Delhi,41502,Returned
+ORD00008,2024-06-21,Fashion,T-Shirt,Chennai,59296,Cancelled
+ORD00009,2024-09-01,Grocery,Oil,Pune,21423,Delivered
+ORD00010,2024-06-09,Grocery,Sugar,Pune,1306,Returned
+ORD00011,2024-04-11,Home,Curtains,Chennai,39103,Cancelled
+ORD00012,2024-04-02,Electronics,Mobile,Kolkata,14618,Cancelled
+ORD00013,2024-12-14,Grocery,Snacks,Chennai,20075,Returned
+ORD00014,2024-05-02,Books,Novel,Mumbai,31126,Cancelled
+ORD00015,2024-11-10,Electronics,Mobile,Delhi,6614,Returned
+ORD00016,2024-11-05,Books,Notebook,Chennai,54252,Cancelled
+ORD00017,2024-07-21,Books,Comics,Chennai,29368,Returned
+ORD00018,2024-08-03,Electronics,Smart TV,Delhi,69840,Returned
+ORD00019,2024-02-29,Electronics,Headphones,Pune,62834,Cancelled
+ORD00020,2024-06-24,Books,Comics,Pune,48824,Returned
+ORD00021,2024-01-25,Home,Bed Sheet,Pune,63750,Returned
+ORD00022,2024-06-08,Electronics,Smart TV,Hyderabad,56687,Delivered
+ORD00023,2024-04-03,Home,Cookware,Delhi,13371,Delivered
+ORD00024,2024-07-23,Electronics,Mobile,Hyderabad,12036,Delivered
+ORD00025,2024-07-17,Books,Notebook,Pune,16068,Delivered
+ORD00026,2024-04-17,Grocery,Sugar,Kolkata,30010,Delivered
+ORD00027,2024-02-27,Home,Curtains,Pune,55891,Delivered
+ORD00028,2024-05-20,Fashion,Jeans,Kolkata,33144,Cancelled
+ORD00029,2024-11-28,Electronics,Headphones,Kolkata,58504,Delivered
+ORD00030,2024-01-04,Grocery,Sugar,Mumbai,14445,Cancelled
+ORD00031,2024-04-09,Electronics,Smart TV,Hyderabad,60608,Cancelled
+ORD00032,2024-03-07,Fashion,Jacket,Kolkata,47344,Returned
+ORD00033,2024-11-23,Books,Comics,Kolkata,66448,Delivered
+ORD00034,2024-11-19,Grocery,Oil,Bangalore,33028,Delivered
+ORD00035,2024-12-04,Electronics,Mobile,Kolkata,13318,Cancelled
+ORD00036,2024-07-20,Grocery,Rice,Kolkata,51663,Returned
+ORD00037,2024-08-19,Books,Comics,Mumbai,36483,Cancelled
+ORD00038,2024-03-30,Electronics,Headphones,Kolkata,78697,Returned
+ORD00039,2024-04-16,Fashion,Jeans,Bangalore,48202,Cancelled
+ORD00040,2024-09-08,Home,Cookware,Mumbai,29547,Cancelled
+ORD00041,2024-08-30,Fashion,Shoes,Hyderabad,63287,Cancelled
+ORD00042,2024-04-01,Books,Novel,Chennai,44706,Delivered
+ORD00043,2024-01-15,Electronics,Smart TV,Delhi,35799,Delivered
+ORD00044,2024-08-13,Fashion,Jeans,Pune,15993,Returned
+ORD00045,2024-10-15,Books,Notebook,Chennai,56565,Delivered
+ORD00046,2024-03-08,Books,Comics,Chennai,56342,Returned
+ORD00047,2024-02-20,Books,Comics,Hyderabad,76289,Returned
+ORD00048,2024-04-03,Home,Bed Sheet,Pune,54801,Cancelled
+ORD00049,2024-02-10,Grocery,Sugar,Chennai,12628,Delivered
+ORD00050,2024-03-21,Electronics,Mobile,Hyderabad,10628,Returned
+ORD00051,2024-01-24,Books,Comics,Chennai,27939,Returned
+ORD00052,2024-04-09,Grocery,Oil,Mumbai,30889,Returned
+ORD00053,2024-12-25,Electronics,Mobile,Bangalore,38631,Delivered
+ORD00054,2024-10-16,Grocery,Rice,Mumbai,66055,Cancelled
+ORD00055,2024-01-23,Grocery,Sugar,Delhi,75618,Returned
+ORD00056,2024-11-18,Books,Notebook,Hyderabad,18974,Returned
+ORD00057,2024-09-27,Fashion,Jacket,Hyderabad,44160,Delivered
+ORD00058,2024-10-01,Home,Cookware,Pune,31787,Delivered
+ORD00059,2024-10-05,Home,Cookware,Delhi,34682,Cancelled
+ORD00060,2024-09-19,Books,Novel,Hyderabad,32048,Returned
+ORD00061,2024-10-04,Electronics,Laptop,Pune,31157,Cancelled
+ORD00062,2024-10-19,Fashion,Shoes,Mumbai,31292,Cancelled
+ORD00063,2024-10-14,Grocery,Oil,Delhi,72153,Returned
+ORD00064,2024-01-20,Electronics,Laptop,Mumbai,67554,Cancelled
+ORD00065,2024-08-14,Electronics,Smart TV,Chennai,15782,Delivered
+ORD00066,2024-03-08,Electronics,Smart TV,Delhi,32855,Delivered
+ORD00067,2024-01-05,Home,Curtains,Bangalore,41942,Delivered
+ORD00068,2024-09-21,Fashion,Jeans,Pune,59982,Returned
+ORD00069,2024-01-19,Home,Bed Sheet,Bangalore,19583,Delivered
+ORD00070,2024-07-22,Grocery,Snacks,Bangalore,33509,Returned
+ORD00071,2024-08-25,Fashion,Shoes,Pune,33279,Cancelled
+ORD00072,2024-09-04,Electronics,Laptop,Hyderabad,11904,Delivered
+ORD00073,2024-09-22,Books,Novel,Pune,67660,Delivered
+ORD00074,2024-12-15,Books,Novel,Kolkata,14278,Cancelled
+ORD00075,2024-09-25,Home,Cookware,Bangalore,22342,Cancelled
+ORD00076,2024-04-03,Fashion,T-Shirt,Chennai,8186,Delivered
+ORD00077,2024-09-27,Home,Cookware,Kolkata,64221,Cancelled
+ORD00078,2024-12-14,Home,Curtains,Pune,10573,Delivered
+ORD00079,2024-03-22,Electronics,Smart TV,Bangalore,23392,Delivered
+ORD00080,2024-04-13,Electronics,Headphones,Hyderabad,68943,Delivered
+ORD00081,2024-02-13,Fashion,Shoes,Delhi,20677,Returned
+ORD00082,2024-06-20,Fashion,Jacket,Kolkata,22182,Delivered
+ORD00083,2024-12-22,Fashion,Shoes,Delhi,31725,Cancelled
+ORD00084,2024-08-17,Books,Comics,Bangalore,33911,Delivered
+ORD00085,2024-08-05,Grocery,Sugar,Chennai,52983,Cancelled
+ORD00086,2024-07-27,Books,Comics,Kolkata,4364,Cancelled
+ORD00087,2024-12-19,Grocery,Oil,Pune,67447,Returned
+ORD00088,2024-10-30,Books,Notebook,Kolkata,23220,Cancelled
+ORD00089,2024-02-13,Electronics,Laptop,Chennai,8071,Delivered
+ORD00090,2024-05-06,Electronics,Laptop,Kolkata,24820,Cancelled
+ORD00091,2024-08-13,Electronics,Laptop,Chennai,60110,Cancelled
+ORD00092,2024-10-25,Grocery,Snacks,Pune,46227,Delivered
+ORD00093,2024-08-13,Books,Comics,Bangalore,31357,Cancelled
+ORD00094,2024-12-09,Fashion,T-Shirt,Bangalore,66348,Delivered
+ORD00095,2024-08-17,Electronics,Headphones,Pune,64550,Cancelled
+ORD00096,2024-09-21,Electronics,Headphones,Pune,30482,Returned
+ORD00097,2024-03-05,Grocery,Oil,Mumbai,67443,Cancelled
+ORD00098,2024-07-31,Grocery,Rice,Mumbai,61450,Cancelled
+ORD00099,2024-01-02,Electronics,Laptop,Hyderabad,43620,Returned
+ORD00100,2024-03-09,Books,Novel,Pune,1861,Delivered
+ORD00101,2024-08-11,Grocery,Snacks,Bangalore,78539,Returned
+ORD00102,2024-11-29,Home,Cookware,Mumbai,9398,Cancelled
+ORD00103,2024-07-29,Grocery,Snacks,Bangalore,26302,Cancelled
+ORD00104,2024-10-14,Fashion,Shoes,Kolkata,67405,Delivered
+ORD00105,2024-09-20,Books,Novel,Chennai,52969,Delivered
+ORD00106,2024-10-28,Fashion,T-Shirt,Hyderabad,6301,Returned
+ORD00107,2024-09-28,Grocery,Oil,Delhi,79535,Delivered
+ORD00108,2024-09-06,Books,Comics,Bangalore,49404,Returned
+ORD00109,2024-12-05,Grocery,Rice,Chennai,5121,Returned
+ORD00110,2024-02-21,Electronics,Mobile,Hyderabad,11890,Returned
+ORD00111,2024-10-02,Fashion,Shoes,Bangalore,15932,Delivered
+ORD00112,2024-10-11,Home,Bed Sheet,Pune,30465,Returned
+ORD00113,2024-12-02,Books,Comics,Chennai,58180,Delivered
+ORD00114,2024-05-06,Grocery,Oil,Pune,19778,Delivered
+ORD00115,2024-02-15,Electronics,Mobile,Kolkata,68277,Cancelled
+ORD00116,2024-05-28,Electronics,Laptop,Pune,37635,Returned
+ORD00117,2024-02-03,Home,Curtains,Bangalore,54648,Cancelled
+ORD00118,2024-11-14,Electronics,Smart TV,Pune,49420,Cancelled
+ORD00119,2024-03-03,Grocery,Snacks,Kolkata,3789,Returned
+ORD00120,2024-07-08,Home,Curtains,Hyderabad,721,Cancelled
+ORD00121,2024-04-28,Electronics,Smart TV,Kolkata,53286,Cancelled
+ORD00122,2024-10-30,Electronics,Smart TV,Chennai,30798,Delivered
+ORD00123,2024-01-15,Electronics,Mobile,Hyderabad,13871,Cancelled
+ORD00124,2024-02-10,Fashion,Jeans,Mumbai,4300,Returned
+ORD00125,2024-02-22,Books,Notebook,Delhi,76486,Delivered
+ORD00126,2024-07-20,Books,Notebook,Hyderabad,52550,Returned
+ORD00127,2024-01-01,Grocery,Rice,Kolkata,13968,Delivered
+ORD00128,2024-03-30,Books,Notebook,Hyderabad,10355,Cancelled
+ORD00129,2024-05-09,Fashion,Jacket,Delhi,37534,Cancelled
+ORD00130,2024-06-22,Books,Novel,Mumbai,69360,Returned
+ORD00131,2024-04-18,Grocery,Sugar,Pune,4086,Cancelled
+ORD00132,2024-05-12,Books,Comics,Kolkata,32886,Cancelled
+ORD00133,2024-12-18,Books,Comics,Delhi,70194,Returned
+ORD00134,2024-06-17,Home,Bed Sheet,Chennai,37906,Delivered
+ORD00135,2024-09-18,Fashion,Shoes,Bangalore,31011,Returned
+ORD00136,2024-05-03,Home,Bed Sheet,Hyderabad,13221,Cancelled
+ORD00137,2024-05-16,Grocery,Rice,Mumbai,9434,Delivered
+ORD00138,2024-06-22,Grocery,Oil,Bangalore,49817,Returned
+ORD00139,2024-11-18,Home,Curtains,Bangalore,8784,Delivered
+ORD00140,2024-11-22,Fashion,Shoes,Mumbai,74153,Returned
+ORD00141,2024-03-03,Fashion,Jacket,Delhi,30356,Cancelled
+ORD00142,2024-01-16,Grocery,Sugar,Chennai,2453,Cancelled
+ORD00143,2024-02-26,Home,Curtains,Hyderabad,33339,Cancelled
+ORD00144,2024-07-30,Grocery,Oil,Hyderabad,13758,Cancelled
+ORD00145,2024-10-05,Fashion,Jeans,Delhi,63882,Delivered
+ORD00146,2024-06-07,Electronics,Laptop,Hyderabad,11051,Delivered
+ORD00147,2024-09-19,Fashion,Jacket,Mumbai,52654,Cancelled
+ORD00148,2024-09-17,Books,Novel,Bangalore,27013,Returned
+ORD00149,2024-10-13,Fashion,Jeans,Bangalore,20180,Returned
+ORD00150,2024-07-08,Books,Novel,Mumbai,20790,Returned
+ORD00151,2024-09-16,Books,Comics,Bangalore,13570,Returned
+ORD00152,2024-12-01,Home,Curtains,Delhi,7081,Returned
+ORD00153,2024-03-11,Fashion,Shoes,Bangalore,39287,Cancelled
+ORD00154,2024-02-03,Electronics,Laptop,Hyderabad,62294,Delivered
+ORD00155,2024-04-07,Fashion,T-Shirt,Kolkata,38507,Returned
+ORD00156,2024-08-22,Grocery,Oil,Chennai,50159,Cancelled
+ORD00157,2024-11-21,Grocery,Oil,Chennai,78248,Delivered
+ORD00158,2024-05-16,Grocery,Rice,Mumbai,6497,Delivered
+ORD00159,2024-06-15,Fashion,Shoes,Kolkata,46938,Returned
+ORD00160,2024-04-13,Home,Cookware,Hyderabad,46560,Returned
+ORD00161,2024-05-14,Electronics,Smart TV,Hyderabad,27974,Delivered
+ORD00162,2024-09-16,Grocery,Snacks,Hyderabad,24394,Returned
+ORD00163,2024-07-10,Grocery,Snacks,Pune,76748,Cancelled
+ORD00164,2024-12-13,Electronics,Smart TV,Hyderabad,77686,Returned
+ORD00165,2024-07-09,Home,Cookware,Kolkata,16222,Cancelled
+ORD00166,2024-06-14,Fashion,Jacket,Kolkata,6398,Returned
+ORD00167,2024-08-15,Home,Bed Sheet,Kolkata,43889,Delivered
+ORD00168,2024-03-16,Grocery,Snacks,Bangalore,33808,Delivered
+ORD00169,2024-04-26,Home,Bed Sheet,Kolkata,36955,Delivered
+ORD00170,2024-07-24,Fashion,Shoes,Pune,6912,Returned
+ORD00171,2024-10-07,Fashion,T-Shirt,Chennai,35850,Cancelled
+ORD00172,2024-04-15,Home,Cookware,Mumbai,578,Delivered
+ORD00173,2024-12-13,Fashion,Shoes,Delhi,10116,Cancelled
+ORD00174,2024-07-25,Grocery,Oil,Pune,57214,Delivered
+ORD00175,2024-04-26,Books,Novel,Hyderabad,26387,Returned
+ORD00176,2024-08-29,Fashion,Shoes,Chennai,49656,Cancelled
+ORD00177,2024-11-11,Electronics,Smart TV,Chennai,64978,Cancelled
+ORD00178,2024-11-28,Fashion,Jacket,Mumbai,73427,Cancelled
+ORD00179,2024-02-18,Fashion,Jeans,Mumbai,14303,Delivered
+ORD00180,2024-11-23,Fashion,Jeans,Chennai,68404,Returned
+ORD00181,2024-01-22,Electronics,Laptop,Chennai,23792,Cancelled
+ORD00182,2024-01-20,Books,Novel,Pune,9114,Returned
+ORD00183,2024-11-27,Home,Curtains,Mumbai,2767,Returned
+ORD00184,2024-06-27,Books,Comics,Delhi,63509,Delivered
+ORD00185,2024-04-22,Fashion,Jeans,Chennai,15727,Returned
+ORD00186,2024-10-29,Home,Curtains,Delhi,23700,Cancelled
+ORD00187,2024-05-25,Electronics,Smart TV,Pune,50388,Returned
+ORD00188,2024-09-23,Fashion,Jacket,Kolkata,7086,Returned
+ORD00189,2024-01-01,Books,Notebook,Pune,44401,Delivered
+ORD00190,2024-05-18,Fashion,Jeans,Delhi,28341,Cancelled
+ORD00191,2024-10-03,Home,Bed Sheet,Kolkata,65196,Delivered
+ORD00192,2024-07-13,Home,Bed Sheet,Bangalore,69916,Returned
+ORD00193,2024-01-14,Books,Notebook,Bangalore,24765,Returned
+ORD00194,2024-11-11,Home,Curtains,Mumbai,53834,Returned
+ORD00195,2024-04-10,Grocery,Snacks,Bangalore,2242,Delivered
+ORD00196,2024-02-19,Home,Cookware,Pune,56229,Returned
+ORD00197,2024-06-14,Electronics,Laptop,Mumbai,62837,Returned
+ORD00198,2024-11-20,Home,Cookware,Mumbai,38057,Delivered
+ORD00199,2024-10-13,Home,Bed Sheet,Delhi,30006,Delivered
+ORD00200,2024-06-04,Grocery,Oil,Chennai,38091,Delivered
+ORD00201,2024-03-01,Electronics,Laptop,Bangalore,28535,Cancelled
+ORD00202,2024-12-17,Fashion,T-Shirt,Chennai,57676,Returned
+ORD00203,2024-10-08,Books,Notebook,Kolkata,4936,Delivered
+ORD00204,2024-08-29,Fashion,Jeans,Mumbai,77071,Delivered
+ORD00205,2024-08-10,Books,Novel,Delhi,56413,Cancelled
+ORD00206,2024-12-24,Books,Novel,Hyderabad,70768,Cancelled
+ORD00207,2024-12-06,Home,Bed Sheet,Kolkata,68302,Cancelled
+ORD00208,2024-01-24,Books,Novel,Hyderabad,8599,Returned
+ORD00209,2024-01-14,Books,Novel,Bangalore,74244,Cancelled
+ORD00210,2024-10-06,Home,Curtains,Bangalore,26466,Delivered
+ORD00211,2024-07-09,Home,Bed Sheet,Kolkata,53519,Cancelled
+ORD00212,2024-08-03,Grocery,Snacks,Chennai,64850,Delivered
+ORD00213,2024-01-26,Fashion,T-Shirt,Hyderabad,62460,Cancelled
+ORD00214,2024-04-24,Grocery,Rice,Delhi,7728,Returned
+ORD00215,2024-02-14,Fashion,Jeans,Bangalore,40121,Cancelled
+ORD00216,2024-06-14,Grocery,Oil,Hyderabad,68001,Returned
+ORD00217,2024-06-12,Home,Curtains,Hyderabad,69770,Delivered
+ORD00218,2024-12-07,Grocery,Oil,Mumbai,47145,Cancelled
+ORD00219,2024-02-09,Home,Bed Sheet,Delhi,5990,Delivered
+ORD00220,2024-09-17,Fashion,T-Shirt,Hyderabad,62009,Returned
+ORD00221,2024-03-25,Grocery,Sugar,Chennai,71883,Returned
+ORD00222,2024-03-01,Grocery,Sugar,Bangalore,76317,Returned
+ORD00223,2024-12-10,Grocery,Snacks,Chennai,37999,Returned
+ORD00224,2024-04-26,Fashion,Jeans,Bangalore,31683,Cancelled
+ORD00225,2024-01-06,Books,Novel,Chennai,65235,Returned
+ORD00226,2024-12-26,Fashion,Jeans,Mumbai,18149,Cancelled
+ORD00227,2024-04-09,Books,Notebook,Pune,40550,Returned
+ORD00228,2024-03-31,Grocery,Rice,Delhi,52709,Returned
+ORD00229,2024-01-27,Grocery,Rice,Chennai,35120,Returned
+ORD00230,2024-08-05,Home,Cookware,Chennai,3711,Returned
+ORD00231,2024-12-22,Home,Cookware,Pune,30296,Delivered
+ORD00232,2024-10-02,Fashion,T-Shirt,Delhi,11709,Cancelled
+ORD00233,2024-10-05,Grocery,Oil,Bangalore,53044,Returned
+ORD00234,2024-10-31,Grocery,Sugar,Delhi,39294,Delivered
+ORD00235,2024-08-27,Electronics,Mobile,Bangalore,57545,Returned
+ORD00236,2024-12-28,Home,Bed Sheet,Kolkata,49039,Returned
+ORD00237,2024-04-30,Home,Bed Sheet,Mumbai,74543,Delivered
+ORD00238,2024-10-07,Grocery,Rice,Kolkata,65285,Cancelled
+ORD00239,2024-10-27,Fashion,Shoes,Bangalore,25758,Cancelled
+ORD00240,2024-06-08,Home,Bed Sheet,Hyderabad,41769,Returned
+ORD00241,2024-03-31,Fashion,Jeans,Delhi,77735,Delivered
+ORD00242,2024-04-27,Electronics,Mobile,Delhi,46379,Delivered
+ORD00243,2024-03-29,Home,Bed Sheet,Pune,17835,Cancelled
+ORD00244,2024-08-28,Fashion,T-Shirt,Delhi,38441,Delivered
+ORD00245,2024-01-26,Electronics,Headphones,Hyderabad,19465,Returned
+ORD00246,2024-02-10,Home,Bed Sheet,Delhi,50941,Delivered
+ORD00247,2024-12-24,Home,Bed Sheet,Pune,30758,Cancelled
+ORD00248,2024-03-12,Books,Notebook,Kolkata,62651,Returned
+ORD00249,2024-01-26,Home,Cookware,Kolkata,17394,Cancelled
+ORD00250,2024-05-08,Grocery,Sugar,Bangalore,69082,Cancelled
+ORD00251,2024-03-19,Home,Bed Sheet,Bangalore,50206,Returned
+ORD00252,2024-08-05,Grocery,Rice,Pune,31628,Returned
+ORD00253,2024-07-22,Fashion,Shoes,Hyderabad,70962,Delivered
+ORD00254,2024-12-04,Grocery,Rice,Kolkata,63264,Returned
+ORD00255,2024-07-18,Grocery,Oil,Mumbai,43062,Cancelled
+ORD00256,2024-04-11,Books,Comics,Chennai,15182,Delivered
+ORD00257,2024-05-07,Home,Bed Sheet,Kolkata,46297,Cancelled
+ORD00258,2024-03-31,Grocery,Snacks,Mumbai,50387,Delivered
+ORD00259,2024-01-16,Fashion,Shoes,Pune,14036,Cancelled
+ORD00260,2024-09-12,Grocery,Sugar,Hyderabad,53030,Returned
+ORD00261,2024-11-21,Electronics,Headphones,Chennai,57895,Delivered
+ORD00262,2024-10-04,Fashion,Jacket,Mumbai,53298,Delivered
+ORD00263,2024-09-01,Fashion,Shoes,Chennai,68333,Returned
+ORD00264,2024-10-04,Home,Bed Sheet,Chennai,22169,Delivered
+ORD00265,2024-03-06,Electronics,Laptop,Pune,18603,Delivered
+ORD00266,2024-08-21,Home,Cookware,Hyderabad,3871,Cancelled
+ORD00267,2024-08-22,Electronics,Laptop,Chennai,74411,Returned
+ORD00268,2024-05-30,Fashion,Jacket,Chennai,41329,Cancelled
+ORD00269,2024-02-13,Books,Comics,Delhi,25281,Delivered
+ORD00270,2024-01-05,Books,Comics,Delhi,15086,Returned
+ORD00271,2024-06-13,Grocery,Snacks,Bangalore,18830,Cancelled
+ORD00272,2024-06-21,Electronics,Smart TV,Bangalore,50272,Cancelled
+ORD00273,2024-09-04,Books,Notebook,Mumbai,19459,Cancelled
+ORD00274,2024-09-21,Home,Cookware,Kolkata,30129,Returned
+ORD00275,2024-08-17,Fashion,Jacket,Kolkata,62910,Delivered
+ORD00276,2024-02-22,Grocery,Rice,Chennai,40232,Delivered
+ORD00277,2024-10-20,Electronics,Smart TV,Bangalore,53204,Returned
+ORD00278,2024-10-05,Home,Bed Sheet,Delhi,18792,Delivered
+ORD00279,2024-04-24,Home,Bed Sheet,Chennai,20041,Delivered
+ORD00280,2024-01-07,Electronics,Headphones,Bangalore,39520,Delivered
+ORD00281,2024-11-02,Grocery,Oil,Kolkata,38709,Delivered
+ORD00282,2024-05-26,Books,Novel,Bangalore,65531,Delivered
+ORD00283,2024-01-06,Books,Novel,Mumbai,71174,Returned
+ORD00284,2024-11-02,Books,Novel,Kolkata,45138,Cancelled
+ORD00285,2024-06-20,Home,Bed Sheet,Bangalore,29824,Cancelled
+ORD00286,2024-02-23,Books,Comics,Mumbai,39714,Returned
+ORD00287,2024-07-01,Grocery,Snacks,Delhi,65896,Delivered
+ORD00288,2024-01-09,Electronics,Mobile,Chennai,62541,Delivered
+ORD00289,2024-08-10,Home,Bed Sheet,Kolkata,41348,Cancelled
+ORD00290,2024-07-25,Electronics,Headphones,Kolkata,27439,Delivered
+ORD00291,2024-08-26,Home,Bed Sheet,Pune,3777,Returned
+ORD00292,2024-03-06,Home,Bed Sheet,Chennai,29362,Returned
+ORD00293,2024-03-06,Home,Cookware,Mumbai,37137,Returned
+ORD00294,2024-08-17,Fashion,Jacket,Chennai,74197,Returned
+ORD00295,2024-07-09,Grocery,Sugar,Pune,31307,Cancelled
+ORD00296,2024-12-05,Fashion,Jacket,Hyderabad,35263,Returned
+ORD00297,2024-09-19,Electronics,Mobile,Pune,70537,Delivered
+ORD00298,2024-08-12,Electronics,Mobile,Chennai,64051,Cancelled
+ORD00299,2024-09-03,Electronics,Mobile,Hyderabad,34407,Cancelled
+ORD00300,2024-03-15,Grocery,Oil,Kolkata,41011,Delivered
+ORD00301,2024-12-03,Home,Cookware,Delhi,2574,Returned
+ORD00302,2024-11-25,Home,Curtains,Mumbai,56049,Returned
+ORD00303,2024-08-13,Books,Comics,Mumbai,78137,Cancelled
+ORD00304,2024-09-23,Home,Bed Sheet,Hyderabad,41057,Delivered
+ORD00305,2024-10-31,Home,Cookware,Kolkata,51638,Returned
+ORD00306,2024-06-25,Electronics,Laptop,Hyderabad,43274,Returned
+ORD00307,2024-01-19,Books,Novel,Mumbai,71506,Returned
+ORD00308,2024-11-12,Fashion,Shoes,Chennai,14308,Cancelled
+ORD00309,2024-12-04,Grocery,Oil,Kolkata,18450,Delivered
+ORD00310,2024-03-13,Books,Novel,Hyderabad,30417,Delivered
+ORD00311,2024-11-22,Books,Comics,Kolkata,34766,Returned
+ORD00312,2024-04-09,Grocery,Snacks,Bangalore,23914,Delivered
+ORD00313,2024-01-29,Home,Curtains,Chennai,1150,Delivered
+ORD00314,2024-03-13,Books,Novel,Delhi,32862,Returned
+ORD00315,2024-12-22,Home,Bed Sheet,Hyderabad,43212,Cancelled
+ORD00316,2024-05-15,Grocery,Snacks,Pune,50295,Delivered
+ORD00317,2024-09-22,Fashion,Jacket,Mumbai,51296,Delivered
+ORD00318,2024-06-12,Fashion,Jeans,Pune,7254,Cancelled
+ORD00319,2024-09-15,Home,Cookware,Delhi,35990,Delivered
+ORD00320,2024-11-30,Books,Notebook,Pune,70820,Returned
+ORD00321,2024-11-07,Electronics,Headphones,Bangalore,18064,Cancelled
+ORD00322,2024-03-27,Home,Curtains,Delhi,73594,Delivered
+ORD00323,2024-06-15,Grocery,Rice,Hyderabad,13413,Returned
+ORD00324,2024-08-01,Electronics,Laptop,Delhi,65634,Delivered
+ORD00325,2024-04-17,Grocery,Snacks,Delhi,22983,Returned
+ORD00326,2024-09-01,Home,Curtains,Mumbai,14200,Cancelled
+ORD00327,2024-04-25,Home,Cookware,Kolkata,50974,Delivered
+ORD00328,2024-01-17,Home,Cookware,Delhi,26644,Cancelled
+ORD00329,2024-02-13,Electronics,Mobile,Bangalore,9514,Cancelled
+ORD00330,2024-08-11,Fashion,T-Shirt,Delhi,30422,Delivered
+ORD00331,2024-08-25,Home,Cookware,Delhi,37156,Delivered
+ORD00332,2024-03-15,Electronics,Mobile,Chennai,59159,Returned
+ORD00333,2024-11-14,Electronics,Mobile,Mumbai,6156,Delivered
+ORD00334,2024-06-07,Home,Curtains,Chennai,45882,Delivered
+ORD00335,2024-05-09,Grocery,Rice,Delhi,62748,Delivered
+ORD00336,2024-06-07,Electronics,Smart TV,Kolkata,40530,Cancelled
+ORD00337,2024-11-26,Grocery,Snacks,Kolkata,34574,Returned
+ORD00338,2024-06-27,Fashion,Jacket,Delhi,77269,Cancelled
+ORD00339,2024-08-05,Home,Curtains,Hyderabad,4105,Returned
+ORD00340,2024-03-09,Home,Curtains,Bangalore,74742,Cancelled
+ORD00341,2024-08-11,Fashion,Shoes,Delhi,30476,Cancelled
+ORD00342,2024-11-24,Fashion,T-Shirt,Chennai,10642,Returned
+ORD00343,2024-09-22,Books,Notebook,Mumbai,7920,Cancelled
+ORD00344,2024-05-01,Home,Curtains,Mumbai,56977,Delivered
+ORD00345,2024-01-10,Home,Curtains,Chennai,78557,Delivered
+ORD00346,2024-05-08,Home,Bed Sheet,Pune,31456,Returned
+ORD00347,2024-07-04,Grocery,Oil,Kolkata,43121,Returned
+ORD00348,2024-06-20,Books,Novel,Chennai,44623,Cancelled
+ORD00349,2024-05-08,Books,Comics,Pune,66174,Cancelled
+ORD00350,2024-04-30,Electronics,Smart TV,Chennai,36135,Delivered
+ORD00351,2024-03-30,Grocery,Oil,Hyderabad,37117,Returned
+ORD00352,2024-07-12,Books,Novel,Pune,37257,Delivered
+ORD00353,2024-03-28,Fashion,T-Shirt,Delhi,6199,Returned
+ORD00354,2024-04-13,Books,Comics,Mumbai,47513,Returned
+ORD00355,2024-04-03,Electronics,Laptop,Kolkata,46489,Returned
+ORD00356,2024-07-30,Books,Novel,Delhi,47057,Returned
+ORD00357,2024-10-11,Home,Cookware,Delhi,11185,Cancelled
+ORD00358,2024-08-19,Home,Bed Sheet,Pune,342,Delivered
+ORD00359,2024-04-06,Electronics,Laptop,Kolkata,6195,Returned
+ORD00360,2024-02-14,Grocery,Sugar,Hyderabad,45312,Cancelled
+ORD00361,2024-02-16,Grocery,Oil,Chennai,1275,Cancelled
+ORD00362,2024-08-25,Fashion,Shoes,Kolkata,58643,Cancelled
+ORD00363,2024-01-06,Books,Notebook,Mumbai,42956,Returned
+ORD00364,2024-09-02,Books,Novel,Chennai,74132,Cancelled
+ORD00365,2024-07-20,Fashion,Shoes,Mumbai,69057,Returned
+ORD00366,2024-05-09,Home,Bed Sheet,Mumbai,72728,Delivered
+ORD00367,2024-05-08,Home,Bed Sheet,Chennai,16056,Cancelled
+ORD00368,2024-04-15,Grocery,Oil,Pune,33245,Returned
+ORD00369,2024-07-09,Electronics,Laptop,Pune,22132,Returned
+ORD00370,2024-11-22,Fashion,T-Shirt,Mumbai,42826,Cancelled
+ORD00371,2024-05-01,Books,Notebook,Bangalore,15595,Cancelled
+ORD00372,2024-01-31,Books,Notebook,Delhi,43329,Cancelled
+ORD00373,2024-04-05,Grocery,Snacks,Kolkata,70022,Delivered
+ORD00374,2024-03-22,Home,Cookware,Chennai,73563,Cancelled
+ORD00375,2024-10-10,Fashion,T-Shirt,Hyderabad,41324,Returned
+ORD00376,2024-02-29,Home,Bed Sheet,Delhi,20349,Cancelled
+ORD00377,2024-07-12,Fashion,T-Shirt,Delhi,73054,Delivered
+ORD00378,2024-01-06,Fashion,T-Shirt,Pune,32420,Delivered
+ORD00379,2024-12-10,Fashion,T-Shirt,Pune,19826,Returned
+ORD00380,2024-06-22,Grocery,Sugar,Chennai,63085,Returned
+ORD00381,2024-09-07,Grocery,Sugar,Chennai,76475,Cancelled
+ORD00382,2024-08-18,Books,Novel,Mumbai,42039,Returned
+ORD00383,2024-06-03,Electronics,Mobile,Pune,18030,Returned
+ORD00384,2024-11-12,Grocery,Rice,Hyderabad,48310,Cancelled
+ORD00385,2024-09-19,Books,Novel,Kolkata,48810,Delivered
+ORD00386,2024-02-14,Grocery,Sugar,Chennai,64694,Delivered
+ORD00387,2024-09-03,Fashion,Jacket,Bangalore,71447,Returned
+ORD00388,2024-06-07,Grocery,Sugar,Pune,48317,Delivered
+ORD00389,2024-09-12,Home,Bed Sheet,Delhi,22934,Delivered
+ORD00390,2024-02-21,Electronics,Mobile,Mumbai,53131,Cancelled
+ORD00391,2024-02-28,Fashion,Jeans,Mumbai,66974,Cancelled
+ORD00392,2024-05-11,Grocery,Snacks,Delhi,69244,Returned
+ORD00393,2024-01-02,Books,Comics,Kolkata,42811,Returned
+ORD00394,2024-04-22,Electronics,Headphones,Delhi,14298,Cancelled
+ORD00395,2024-04-21,Books,Notebook,Bangalore,7339,Cancelled
+ORD00396,2024-04-07,Fashion,Jeans,Bangalore,72814,Cancelled
+ORD00397,2024-03-09,Grocery,Snacks,Delhi,61233,Delivered
+ORD00398,2024-07-15,Electronics,Mobile,Chennai,65079,Returned
+ORD00399,2024-06-07,Home,Cookware,Mumbai,15002,Delivered
+ORD00400,2024-11-22,Grocery,Rice,Hyderabad,2678,Returned
+ORD00401,2024-07-25,Electronics,Headphones,Delhi,52553,Delivered
+ORD00402,2024-02-29,Fashion,Shoes,Kolkata,58264,Returned
+ORD00403,2024-10-29,Books,Comics,Kolkata,39726,Cancelled
+ORD00404,2024-11-20,Fashion,T-Shirt,Mumbai,11526,Delivered
+ORD00405,2024-11-19,Grocery,Oil,Mumbai,14577,Cancelled
+ORD00406,2024-01-18,Books,Novel,Kolkata,31921,Delivered
+ORD00407,2024-07-19,Electronics,Mobile,Mumbai,24529,Returned
+ORD00408,2024-07-28,Books,Notebook,Bangalore,20732,Cancelled
+ORD00409,2024-03-31,Books,Novel,Pune,22080,Delivered
+ORD00410,2024-08-08,Home,Cookware,Bangalore,73958,Returned
+ORD00411,2024-05-08,Grocery,Snacks,Bangalore,5557,Returned
+ORD00412,2024-05-17,Grocery,Oil,Mumbai,69933,Returned
+ORD00413,2024-07-02,Home,Curtains,Mumbai,51614,Delivered
+ORD00414,2024-08-16,Home,Cookware,Mumbai,2801,Returned
+ORD00415,2024-10-08,Fashion,Jacket,Kolkata,29600,Cancelled
+ORD00416,2024-02-12,Home,Bed Sheet,Delhi,32583,Returned
+ORD00417,2024-03-31,Grocery,Sugar,Bangalore,22122,Returned
+ORD00418,2024-08-08,Fashion,Shoes,Kolkata,55849,Returned
+ORD00419,2024-06-01,Grocery,Oil,Mumbai,73573,Returned
+ORD00420,2024-03-03,Home,Bed Sheet,Hyderabad,53056,Cancelled
+ORD00421,2024-04-09,Fashion,T-Shirt,Pune,58284,Returned
+ORD00422,2024-11-25,Home,Curtains,Delhi,60683,Delivered
+ORD00423,2024-07-04,Books,Notebook,Hyderabad,56068,Delivered
+ORD00424,2024-03-09,Grocery,Oil,Bangalore,63387,Cancelled
+ORD00425,2024-12-21,Fashion,Shoes,Hyderabad,47051,Returned
+ORD00426,2024-10-01,Electronics,Smart TV,Pune,29518,Cancelled
+ORD00427,2024-12-07,Fashion,Jacket,Mumbai,26471,Delivered
+ORD00428,2024-09-23,Fashion,Jeans,Hyderabad,21967,Cancelled
+ORD00429,2024-02-19,Home,Bed Sheet,Mumbai,42856,Delivered
+ORD00430,2024-06-22,Books,Notebook,Mumbai,13858,Returned
+ORD00431,2024-01-18,Home,Bed Sheet,Kolkata,17562,Cancelled
+ORD00432,2024-12-26,Grocery,Rice,Bangalore,4041,Returned
+ORD00433,2024-05-31,Home,Cookware,Pune,66053,Returned
+ORD00434,2024-02-17,Electronics,Headphones,Hyderabad,52417,Cancelled
+ORD00435,2024-10-06,Home,Cookware,Delhi,77143,Delivered
+ORD00436,2024-04-14,Fashion,T-Shirt,Bangalore,78876,Returned
+ORD00437,2024-06-07,Fashion,Shoes,Pune,3410,Delivered
+ORD00438,2024-03-18,Grocery,Oil,Delhi,46484,Returned
+ORD00439,2024-02-24,Electronics,Mobile,Delhi,69779,Returned
+ORD00440,2024-07-08,Grocery,Oil,Mumbai,34807,Returned
+ORD00441,2024-01-24,Books,Novel,Mumbai,14742,Delivered
+ORD00442,2024-07-14,Fashion,Shoes,Bangalore,57450,Delivered
+ORD00443,2024-08-25,Home,Cookware,Hyderabad,77662,Returned
+ORD00444,2024-08-10,Grocery,Rice,Kolkata,3269,Returned
+ORD00445,2024-12-09,Home,Cookware,Kolkata,61500,Returned
+ORD00446,2024-11-04,Fashion,Shoes,Hyderabad,38859,Returned
+ORD00447,2024-08-26,Home,Curtains,Hyderabad,39169,Delivered
+ORD00448,2024-07-18,Home,Curtains,Chennai,34989,Returned
+ORD00449,2024-09-21,Fashion,Jeans,Chennai,48753,Cancelled
+ORD00450,2024-12-07,Electronics,Mobile,Bangalore,25007,Cancelled
+ORD00451,2024-11-09,Books,Novel,Delhi,23280,Delivered
+ORD00452,2024-05-11,Home,Bed Sheet,Mumbai,76428,Cancelled
+ORD00453,2024-09-20,Home,Bed Sheet,Mumbai,59803,Delivered
+ORD00454,2024-12-03,Grocery,Snacks,Chennai,35513,Delivered
+ORD00455,2024-07-29,Fashion,T-Shirt,Delhi,21663,Delivered
+ORD00456,2024-08-31,Grocery,Sugar,Mumbai,9529,Cancelled
+ORD00457,2024-09-30,Home,Curtains,Mumbai,60528,Returned
+ORD00458,2024-09-29,Fashion,Jacket,Hyderabad,54438,Returned
+ORD00459,2024-04-02,Home,Bed Sheet,Delhi,45316,Cancelled
+ORD00460,2024-12-05,Books,Novel,Kolkata,70986,Cancelled
+ORD00461,2024-12-15,Books,Notebook,Kolkata,53709,Delivered
+ORD00462,2024-10-21,Fashion,Jacket,Kolkata,38600,Delivered
+ORD00463,2024-11-13,Electronics,Headphones,Pune,63435,Delivered
+ORD00464,2024-11-16,Electronics,Smart TV,Hyderabad,58506,Delivered
+ORD00465,2024-10-20,Grocery,Rice,Mumbai,65356,Cancelled
+ORD00466,2024-06-14,Home,Curtains,Pune,60080,Cancelled
+ORD00467,2024-03-07,Fashion,T-Shirt,Mumbai,45389,Delivered
+ORD00468,2024-05-07,Grocery,Oil,Pune,42986,Returned
+ORD00469,2024-05-03,Grocery,Rice,Hyderabad,27780,Cancelled
+ORD00470,2024-05-19,Electronics,Mobile,Delhi,67947,Delivered
+ORD00471,2024-10-30,Fashion,Jacket,Pune,40183,Returned
+ORD00472,2024-06-29,Fashion,Shoes,Delhi,52164,Returned
+ORD00473,2024-05-08,Grocery,Sugar,Hyderabad,26232,Delivered
+ORD00474,2024-09-27,Electronics,Smart TV,Pune,44637,Cancelled
+ORD00475,2024-03-06,Home,Cookware,Hyderabad,56296,Cancelled
+ORD00476,2024-07-05,Grocery,Snacks,Kolkata,36668,Returned
+ORD00477,2024-11-28,Electronics,Laptop,Delhi,56655,Cancelled
+ORD00478,2024-06-09,Home,Cookware,Delhi,71776,Delivered
+ORD00479,2024-05-17,Books,Novel,Bangalore,52619,Delivered
+ORD00480,2024-09-27,Books,Notebook,Kolkata,46852,Cancelled
+ORD00481,2024-12-28,Electronics,Laptop,Pune,457,Cancelled
+ORD00482,2024-06-16,Home,Curtains,Delhi,7891,Cancelled
+ORD00483,2024-04-03,Fashion,Jeans,Kolkata,45339,Delivered
+ORD00484,2024-09-01,Grocery,Snacks,Chennai,9659,Cancelled
+ORD00485,2024-02-09,Home,Curtains,Bangalore,6926,Returned
+ORD00486,2024-05-10,Home,Cookware,Delhi,13563,Returned
+ORD00487,2024-02-17,Fashion,Jacket,Bangalore,21865,Delivered
+ORD00488,2024-02-05,Fashion,Shoes,Bangalore,27699,Returned
+ORD00489,2024-12-29,Electronics,Mobile,Bangalore,12433,Cancelled
+ORD00490,2024-11-04,Home,Curtains,Mumbai,2009,Delivered
+ORD00491,2024-06-14,Grocery,Snacks,Delhi,26035,Delivered
+ORD00492,2024-07-13,Home,Cookware,Delhi,60916,Returned
+ORD00493,2024-09-21,Grocery,Snacks,Hyderabad,24511,Delivered
+ORD00494,2024-11-03,Home,Bed Sheet,Delhi,59231,Cancelled
+ORD00495,2024-02-06,Books,Notebook,Bangalore,30403,Delivered
+ORD00496,2024-04-05,Grocery,Sugar,Bangalore,56941,Returned
+ORD00497,2024-03-11,Grocery,Snacks,Delhi,9798,Delivered
+ORD00498,2024-12-03,Fashion,Jacket,Hyderabad,78421,Cancelled
+ORD00499,2024-11-24,Fashion,T-Shirt,Chennai,6417,Delivered
+ORD00500,2024-05-12,Fashion,Jeans,Chennai,48142,Returned
+ORD00501,2024-06-29,Electronics,Headphones,Hyderabad,34794,Cancelled
+ORD00502,2024-06-23,Grocery,Rice,Kolkata,67939,Delivered
+ORD00503,2024-02-13,Electronics,Mobile,Bangalore,25154,Delivered
+ORD00504,2024-10-08,Electronics,Headphones,Chennai,10795,Cancelled
+ORD00505,2024-08-25,Fashion,Jacket,Mumbai,8271,Returned
+ORD00506,2024-01-15,Electronics,Headphones,Pune,68029,Returned
+ORD00507,2024-02-02,Home,Cookware,Bangalore,72328,Delivered
+ORD00508,2024-09-07,Electronics,Mobile,Chennai,60052,Delivered
+ORD00509,2024-10-31,Grocery,Sugar,Kolkata,33361,Delivered
+ORD00510,2024-09-01,Books,Notebook,Pune,4727,Delivered
+ORD00511,2024-10-15,Books,Notebook,Bangalore,74336,Cancelled
+ORD00512,2024-12-23,Home,Curtains,Mumbai,67516,Cancelled
+ORD00513,2024-03-28,Electronics,Smart TV,Pune,30292,Cancelled
+ORD00514,2024-10-11,Home,Curtains,Hyderabad,78060,Delivered
+ORD00515,2024-01-02,Fashion,Jacket,Bangalore,69304,Delivered
+ORD00516,2024-08-20,Books,Notebook,Bangalore,79032,Cancelled
+ORD00517,2024-05-15,Books,Notebook,Mumbai,74159,Delivered
+ORD00518,2024-05-15,Grocery,Oil,Chennai,50313,Delivered
+ORD00519,2024-12-28,Electronics,Smart TV,Kolkata,31307,Delivered
+ORD00520,2024-04-09,Grocery,Oil,Mumbai,68558,Cancelled
+ORD00521,2024-07-19,Grocery,Oil,Kolkata,36356,Returned
+ORD00522,2024-09-14,Electronics,Smart TV,Hyderabad,23844,Delivered
+ORD00523,2024-02-06,Fashion,Shoes,Delhi,43877,Delivered
+ORD00524,2024-05-31,Electronics,Smart TV,Hyderabad,28512,Delivered
+ORD00525,2024-03-23,Books,Comics,Delhi,73052,Cancelled
+ORD00526,2024-11-11,Home,Curtains,Pune,8425,Returned
+ORD00527,2024-08-07,Home,Curtains,Hyderabad,67455,Delivered
+ORD00528,2024-07-19,Electronics,Headphones,Hyderabad,21919,Cancelled
+ORD00529,2024-09-29,Books,Novel,Delhi,22525,Cancelled
+ORD00530,2024-11-01,Books,Notebook,Pune,48537,Delivered
+ORD00531,2024-06-24,Fashion,Jeans,Chennai,50856,Delivered
+ORD00532,2024-11-17,Home,Cookware,Chennai,79548,Cancelled
+ORD00533,2024-06-16,Grocery,Snacks,Bangalore,68376,Delivered
+ORD00534,2024-03-26,Books,Novel,Hyderabad,47688,Cancelled
+ORD00535,2024-01-10,Books,Novel,Bangalore,16421,Cancelled
+ORD00536,2024-11-20,Electronics,Mobile,Chennai,73007,Cancelled
+ORD00537,2024-06-28,Grocery,Sugar,Kolkata,77018,Returned
+ORD00538,2024-12-31,Grocery,Oil,Hyderabad,58148,Delivered
+ORD00539,2024-01-28,Grocery,Sugar,Bangalore,72044,Delivered
+ORD00540,2024-02-29,Electronics,Laptop,Pune,67158,Cancelled
+ORD00541,2024-07-07,Grocery,Rice,Mumbai,71498,Returned
+ORD00542,2024-05-05,Books,Novel,Mumbai,42887,Cancelled
+ORD00543,2024-06-09,Fashion,Shoes,Pune,20781,Returned
+ORD00544,2024-08-07,Grocery,Sugar,Delhi,28793,Cancelled
+ORD00545,2024-06-11,Fashion,Jacket,Chennai,60604,Cancelled
+ORD00546,2024-02-27,Home,Cookware,Pune,60578,Returned
+ORD00547,2024-09-05,Electronics,Laptop,Hyderabad,37949,Returned
+ORD00548,2024-08-29,Grocery,Rice,Bangalore,52915,Returned
+ORD00549,2024-09-09,Home,Bed Sheet,Kolkata,24434,Returned
+ORD00550,2024-04-13,Books,Notebook,Kolkata,31398,Returned
+ORD00551,2024-02-06,Grocery,Oil,Kolkata,14873,Returned
+ORD00552,2024-01-03,Grocery,Sugar,Pune,36709,Cancelled
+ORD00553,2024-10-26,Books,Notebook,Hyderabad,37645,Delivered
+ORD00554,2024-03-13,Home,Bed Sheet,Kolkata,46552,Delivered
+ORD00555,2024-11-04,Home,Cookware,Kolkata,13714,Cancelled
+ORD00556,2024-06-22,Fashion,Shoes,Bangalore,35998,Delivered
+ORD00557,2024-06-25,Electronics,Smart TV,Mumbai,48550,Returned
+ORD00558,2024-04-23,Fashion,Jeans,Chennai,61761,Cancelled
+ORD00559,2024-06-17,Grocery,Snacks,Delhi,11132,Returned
+ORD00560,2024-02-08,Fashion,T-Shirt,Chennai,78036,Delivered
+ORD00561,2024-07-02,Home,Curtains,Chennai,63568,Cancelled
+ORD00562,2024-07-29,Grocery,Oil,Mumbai,71541,Cancelled
+ORD00563,2024-03-12,Home,Curtains,Delhi,27935,Delivered
+ORD00564,2024-07-17,Electronics,Headphones,Delhi,2941,Cancelled
+ORD00565,2024-07-21,Home,Cookware,Chennai,71525,Returned
+ORD00566,2024-12-26,Books,Novel,Mumbai,21762,Returned
+ORD00567,2024-09-20,Electronics,Laptop,Pune,13360,Returned
+ORD00568,2024-03-21,Fashion,T-Shirt,Bangalore,17595,Returned
+ORD00569,2024-04-30,Home,Cookware,Hyderabad,51506,Cancelled
+ORD00570,2024-12-10,Home,Cookware,Pune,7479,Returned
+ORD00571,2024-07-12,Home,Cookware,Delhi,9676,Cancelled
+ORD00572,2024-09-15,Grocery,Rice,Chennai,66014,Delivered
+ORD00573,2024-10-29,Home,Curtains,Pune,35481,Cancelled
+ORD00574,2024-10-25,Fashion,Jacket,Hyderabad,36038,Returned
+ORD00575,2024-04-27,Fashion,Jacket,Pune,51551,Returned
+ORD00576,2024-01-08,Fashion,Jeans,Mumbai,31134,Cancelled
+ORD00577,2024-06-14,Grocery,Snacks,Kolkata,37077,Delivered
+ORD00578,2024-03-23,Fashion,T-Shirt,Mumbai,29044,Delivered
+ORD00579,2024-07-16,Grocery,Snacks,Hyderabad,33895,Cancelled
+ORD00580,2024-01-25,Grocery,Rice,Mumbai,52027,Cancelled
+ORD00581,2024-03-03,Fashion,T-Shirt,Hyderabad,4534,Delivered
+ORD00582,2024-09-24,Grocery,Sugar,Kolkata,37417,Cancelled
+ORD00583,2024-02-19,Grocery,Snacks,Kolkata,67421,Returned
+ORD00584,2024-07-11,Fashion,T-Shirt,Kolkata,11276,Returned
+ORD00585,2024-04-12,Home,Bed Sheet,Bangalore,41750,Cancelled
+ORD00586,2024-03-13,Grocery,Rice,Delhi,1679,Cancelled
+ORD00587,2024-07-21,Fashion,Jeans,Chennai,66509,Delivered
+ORD00588,2024-10-20,Books,Comics,Bangalore,21780,Returned
+ORD00589,2024-01-20,Home,Cookware,Kolkata,25607,Returned
+ORD00590,2024-11-11,Electronics,Headphones,Chennai,23722,Cancelled
+ORD00591,2024-06-17,Books,Novel,Pune,50430,Returned
+ORD00592,2024-02-13,Grocery,Snacks,Hyderabad,59591,Returned
+ORD00593,2024-06-11,Home,Cookware,Mumbai,24482,Returned
+ORD00594,2024-08-10,Electronics,Mobile,Delhi,14231,Returned
+ORD00595,2024-06-04,Grocery,Oil,Kolkata,57589,Cancelled
+ORD00596,2024-07-17,Fashion,Jeans,Chennai,54242,Delivered
+ORD00597,2024-11-06,Grocery,Snacks,Bangalore,14289,Delivered
+ORD00598,2024-11-01,Grocery,Rice,Bangalore,30886,Delivered
+ORD00599,2024-11-16,Home,Cookware,Pune,42418,Cancelled
+ORD00600,2024-10-28,Electronics,Smart TV,Mumbai,69899,Cancelled
+ORD00601,2024-12-29,Books,Notebook,Kolkata,38792,Returned
+ORD00602,2024-08-04,Electronics,Headphones,Mumbai,28542,Delivered
+ORD00603,2024-11-27,Books,Novel,Delhi,60386,Cancelled
+ORD00604,2024-06-09,Books,Notebook,Chennai,1765,Returned
+ORD00605,2024-10-10,Electronics,Smart TV,Kolkata,30995,Cancelled
+ORD00606,2024-03-17,Grocery,Oil,Mumbai,43147,Returned
+ORD00607,2024-12-19,Grocery,Oil,Mumbai,29130,Returned
+ORD00608,2024-11-19,Books,Novel,Pune,2573,Returned
+ORD00609,2024-05-30,Grocery,Rice,Bangalore,23014,Returned
+ORD00610,2024-03-23,Electronics,Headphones,Chennai,15527,Delivered
+ORD00611,2024-07-10,Electronics,Smart TV,Mumbai,16659,Cancelled
+ORD00612,2024-02-24,Home,Cookware,Mumbai,45501,Cancelled
+ORD00613,2024-08-08,Books,Novel,Kolkata,43936,Cancelled
+ORD00614,2024-12-21,Books,Novel,Kolkata,36140,Cancelled
+ORD00615,2024-07-22,Books,Notebook,Hyderabad,41229,Cancelled
+ORD00616,2024-04-15,Grocery,Rice,Chennai,25290,Cancelled
+ORD00617,2024-09-01,Grocery,Snacks,Mumbai,35405,Cancelled
+ORD00618,2024-11-22,Books,Notebook,Hyderabad,43721,Returned
+ORD00619,2024-09-11,Fashion,Jacket,Delhi,12919,Cancelled
+ORD00620,2024-01-14,Grocery,Rice,Mumbai,67787,Cancelled
+ORD00621,2024-06-30,Grocery,Sugar,Kolkata,48254,Cancelled
+ORD00622,2024-09-03,Books,Notebook,Bangalore,63963,Cancelled
+ORD00623,2024-10-31,Grocery,Sugar,Pune,72603,Cancelled
+ORD00624,2024-02-09,Grocery,Sugar,Mumbai,62544,Returned
+ORD00625,2024-12-09,Fashion,Jacket,Mumbai,20324,Returned
+ORD00626,2024-07-15,Electronics,Smart TV,Chennai,13102,Returned
+ORD00627,2024-02-07,Home,Curtains,Kolkata,57299,Returned
+ORD00628,2024-02-23,Fashion,Jeans,Kolkata,59744,Cancelled
+ORD00629,2024-07-26,Home,Cookware,Delhi,1495,Delivered
+ORD00630,2024-07-20,Fashion,Shoes,Delhi,58680,Delivered
+ORD00631,2024-07-22,Electronics,Laptop,Bangalore,30347,Returned
+ORD00632,2024-05-26,Electronics,Mobile,Hyderabad,4053,Delivered
+ORD00633,2024-02-15,Grocery,Oil,Hyderabad,29098,Returned
+ORD00634,2024-03-29,Electronics,Smart TV,Bangalore,15666,Delivered
+ORD00635,2024-12-01,Grocery,Rice,Pune,2311,Cancelled
+ORD00636,2024-03-10,Grocery,Rice,Mumbai,41197,Returned
+ORD00637,2024-07-08,Fashion,Jeans,Bangalore,27589,Cancelled
+ORD00638,2024-08-26,Home,Cookware,Mumbai,55226,Delivered
+ORD00639,2024-02-14,Books,Comics,Pune,30795,Delivered
+ORD00640,2024-04-18,Books,Comics,Pune,52772,Cancelled
+ORD00641,2024-07-15,Electronics,Laptop,Chennai,17980,Returned
+ORD00642,2024-01-24,Books,Notebook,Kolkata,9360,Delivered
+ORD00643,2024-10-20,Fashion,Shoes,Mumbai,36572,Cancelled
+ORD00644,2024-04-25,Home,Bed Sheet,Chennai,50649,Delivered
+ORD00645,2024-03-05,Fashion,T-Shirt,Pune,16592,Returned
+ORD00646,2024-03-02,Books,Novel,Hyderabad,68918,Returned
+ORD00647,2024-06-17,Grocery,Sugar,Bangalore,15316,Cancelled
+ORD00648,2024-05-17,Electronics,Smart TV,Chennai,56076,Cancelled
+ORD00649,2024-04-15,Electronics,Smart TV,Delhi,21880,Returned
+ORD00650,2024-03-23,Fashion,T-Shirt,Mumbai,52470,Delivered
+ORD00651,2024-07-16,Home,Bed Sheet,Hyderabad,51099,Cancelled
+ORD00652,2024-05-13,Electronics,Laptop,Delhi,1776,Delivered
+ORD00653,2024-10-03,Electronics,Smart TV,Pune,32757,Returned
+ORD00654,2024-04-26,Grocery,Oil,Kolkata,57132,Cancelled
+ORD00655,2024-02-18,Books,Comics,Kolkata,43826,Delivered
+ORD00656,2024-02-28,Home,Bed Sheet,Mumbai,2914,Returned
+ORD00657,2024-12-02,Grocery,Oil,Bangalore,56159,Returned
+ORD00658,2024-11-15,Books,Notebook,Delhi,29076,Returned
+ORD00659,2024-08-17,Books,Notebook,Pune,14471,Cancelled
+ORD00660,2024-09-01,Electronics,Smart TV,Delhi,30718,Cancelled
+ORD00661,2024-08-01,Books,Notebook,Chennai,79907,Cancelled
+ORD00662,2024-05-27,Electronics,Smart TV,Hyderabad,42064,Returned
+ORD00663,2024-11-21,Electronics,Smart TV,Bangalore,69165,Cancelled
+ORD00664,2024-03-07,Electronics,Smart TV,Pune,54000,Cancelled
+ORD00665,2024-08-21,Electronics,Mobile,Chennai,42462,Delivered
+ORD00666,2024-02-16,Electronics,Mobile,Hyderabad,46450,Cancelled
+ORD00667,2024-07-27,Home,Bed Sheet,Kolkata,34466,Delivered
+ORD00668,2024-08-20,Home,Bed Sheet,Chennai,21179,Cancelled
+ORD00669,2024-01-18,Fashion,Jeans,Hyderabad,54929,Cancelled
+ORD00670,2024-06-11,Electronics,Headphones,Bangalore,47295,Returned
+ORD00671,2024-12-30,Grocery,Snacks,Hyderabad,14370,Cancelled
+ORD00672,2024-01-24,Electronics,Mobile,Delhi,29135,Returned
+ORD00673,2024-02-16,Home,Bed Sheet,Kolkata,8430,Delivered
+ORD00674,2024-01-21,Grocery,Snacks,Delhi,21754,Returned
+ORD00675,2024-11-26,Electronics,Mobile,Kolkata,24460,Delivered
+ORD00676,2024-08-30,Books,Comics,Hyderabad,32769,Cancelled
+ORD00677,2024-04-24,Grocery,Oil,Pune,60791,Returned
+ORD00678,2024-07-15,Grocery,Rice,Delhi,6162,Returned
+ORD00679,2024-04-27,Electronics,Mobile,Kolkata,71785,Delivered
+ORD00680,2024-06-01,Books,Novel,Chennai,22247,Delivered
+ORD00681,2024-08-18,Electronics,Smart TV,Mumbai,78704,Cancelled
+ORD00682,2024-03-14,Books,Notebook,Kolkata,15225,Delivered
+ORD00683,2024-11-27,Electronics,Smart TV,Chennai,3591,Delivered
+ORD00684,2024-05-11,Fashion,T-Shirt,Delhi,47136,Returned
+ORD00685,2024-10-22,Electronics,Headphones,Hyderabad,9965,Returned
+ORD00686,2024-12-14,Fashion,T-Shirt,Bangalore,29868,Delivered
+ORD00687,2024-11-05,Grocery,Sugar,Chennai,13573,Returned
+ORD00688,2024-01-27,Home,Bed Sheet,Bangalore,51786,Returned
+ORD00689,2024-09-12,Fashion,Jeans,Chennai,23132,Returned
+ORD00690,2024-12-19,Books,Comics,Hyderabad,64988,Cancelled
+ORD00691,2024-08-06,Grocery,Rice,Bangalore,19272,Returned
+ORD00692,2024-03-31,Grocery,Sugar,Mumbai,56846,Delivered
+ORD00693,2024-04-29,Electronics,Mobile,Chennai,55929,Delivered
+ORD00694,2024-11-10,Home,Bed Sheet,Hyderabad,29005,Cancelled
+ORD00695,2024-05-07,Fashion,Jeans,Mumbai,28656,Delivered
+ORD00696,2024-10-08,Books,Novel,Delhi,6154,Delivered
+ORD00697,2024-01-08,Books,Notebook,Mumbai,4141,Returned
+ORD00698,2024-02-01,Books,Notebook,Hyderabad,30612,Returned
+ORD00699,2024-01-30,Books,Comics,Bangalore,49142,Delivered
+ORD00700,2024-12-14,Books,Notebook,Bangalore,19169,Delivered
+ORD00701,2024-01-13,Books,Novel,Hyderabad,58349,Returned
+ORD00702,2024-04-04,Grocery,Rice,Bangalore,21386,Returned
+ORD00703,2024-06-01,Fashion,T-Shirt,Delhi,32483,Returned
+ORD00704,2024-10-10,Fashion,Jeans,Bangalore,24109,Cancelled
+ORD00705,2024-04-28,Grocery,Snacks,Pune,40065,Returned
+ORD00706,2024-03-29,Books,Comics,Pune,28032,Cancelled
+ORD00707,2024-11-12,Grocery,Sugar,Chennai,37942,Returned
+ORD00708,2024-01-04,Electronics,Headphones,Kolkata,54904,Cancelled
+ORD00709,2024-07-20,Fashion,Shoes,Mumbai,64217,Delivered
+ORD00710,2024-07-16,Home,Curtains,Bangalore,65661,Delivered
+ORD00711,2024-07-30,Books,Comics,Delhi,66413,Returned
+ORD00712,2024-12-26,Grocery,Oil,Kolkata,13510,Returned
+ORD00713,2024-12-15,Home,Cookware,Mumbai,32356,Returned
+ORD00714,2024-09-27,Fashion,Jacket,Mumbai,884,Delivered
+ORD00715,2024-03-05,Grocery,Oil,Hyderabad,12618,Returned
+ORD00716,2024-07-08,Books,Novel,Kolkata,2758,Returned
+ORD00717,2024-04-15,Fashion,Jeans,Kolkata,13717,Cancelled
+ORD00718,2024-09-13,Grocery,Sugar,Mumbai,23722,Cancelled
+ORD00719,2024-02-07,Electronics,Laptop,Kolkata,43729,Delivered
+ORD00720,2024-04-09,Home,Bed Sheet,Kolkata,49509,Cancelled
+ORD00721,2024-11-17,Books,Comics,Bangalore,8347,Delivered
+ORD00722,2024-08-29,Electronics,Mobile,Delhi,50022,Cancelled
+ORD00723,2024-04-07,Grocery,Sugar,Bangalore,63461,Returned
+ORD00724,2024-02-20,Books,Notebook,Bangalore,64254,Delivered
+ORD00725,2024-07-22,Home,Cookware,Chennai,64567,Delivered
+ORD00726,2024-08-06,Grocery,Snacks,Hyderabad,23908,Cancelled
+ORD00727,2024-10-19,Fashion,Jacket,Kolkata,26536,Delivered
+ORD00728,2024-06-18,Books,Notebook,Mumbai,43169,Delivered
+ORD00729,2024-04-28,Electronics,Headphones,Delhi,60827,Returned
+ORD00730,2024-04-01,Books,Comics,Delhi,25096,Returned
+ORD00731,2024-12-21,Books,Comics,Chennai,33026,Cancelled
+ORD00732,2024-01-17,Fashion,Jeans,Delhi,40032,Delivered
+ORD00733,2024-08-04,Books,Novel,Delhi,11987,Returned
+ORD00734,2024-01-04,Books,Novel,Mumbai,63878,Cancelled
+ORD00735,2024-11-22,Electronics,Smart TV,Mumbai,63966,Delivered
+ORD00736,2024-09-11,Fashion,Jeans,Hyderabad,39554,Cancelled
+ORD00737,2024-12-31,Grocery,Oil,Pune,77610,Returned
+ORD00738,2024-05-15,Electronics,Smart TV,Delhi,64424,Cancelled
+ORD00739,2024-03-07,Books,Notebook,Delhi,73622,Returned
+ORD00740,2024-06-01,Electronics,Headphones,Kolkata,2399,Cancelled
+ORD00741,2024-02-10,Electronics,Mobile,Bangalore,67765,Returned
+ORD00742,2024-12-20,Grocery,Snacks,Mumbai,79921,Cancelled
+ORD00743,2024-05-13,Grocery,Snacks,Bangalore,48966,Cancelled
+ORD00744,2024-01-27,Grocery,Oil,Bangalore,62049,Cancelled
+ORD00745,2024-09-19,Fashion,Shoes,Chennai,72483,Delivered
+ORD00746,2024-08-29,Home,Cookware,Bangalore,45892,Cancelled
+ORD00747,2024-05-04,Home,Cookware,Chennai,78702,Returned
+ORD00748,2024-06-13,Fashion,T-Shirt,Pune,22286,Returned
+ORD00749,2024-12-14,Grocery,Sugar,Mumbai,29802,Cancelled
+ORD00750,2024-09-10,Grocery,Sugar,Delhi,76367,Delivered
+ORD00751,2024-07-07,Books,Comics,Kolkata,39317,Delivered
+ORD00752,2024-09-11,Grocery,Oil,Hyderabad,8315,Cancelled
+ORD00753,2024-07-06,Grocery,Oil,Chennai,78543,Delivered
+ORD00754,2024-06-04,Home,Curtains,Kolkata,1822,Delivered
+ORD00755,2024-12-14,Fashion,Shoes,Pune,10439,Returned
+ORD00756,2024-12-24,Grocery,Oil,Kolkata,1502,Delivered
+ORD00757,2024-09-12,Electronics,Laptop,Kolkata,41156,Returned
+ORD00758,2024-11-19,Fashion,Shoes,Delhi,3156,Returned
+ORD00759,2024-07-21,Electronics,Smart TV,Hyderabad,1133,Delivered
+ORD00760,2024-04-16,Electronics,Headphones,Chennai,6956,Cancelled
+ORD00761,2024-04-27,Home,Cookware,Mumbai,34606,Cancelled
+ORD00762,2024-10-26,Grocery,Sugar,Hyderabad,77582,Delivered
+ORD00763,2024-02-29,Electronics,Headphones,Pune,49018,Delivered
+ORD00764,2024-10-23,Fashion,Jacket,Delhi,51092,Cancelled
+ORD00765,2024-02-28,Books,Novel,Hyderabad,73171,Returned
+ORD00766,2024-01-25,Books,Notebook,Mumbai,67253,Delivered
+ORD00767,2024-02-20,Grocery,Oil,Hyderabad,4983,Returned
+ORD00768,2024-02-24,Fashion,Jacket,Kolkata,59211,Returned
+ORD00769,2024-10-16,Electronics,Headphones,Pune,69500,Returned
+ORD00770,2024-11-15,Home,Bed Sheet,Pune,46919,Delivered
+ORD00771,2024-01-23,Grocery,Snacks,Mumbai,61319,Delivered
+ORD00772,2024-04-24,Books,Notebook,Bangalore,63131,Cancelled
+ORD00773,2024-12-07,Fashion,T-Shirt,Mumbai,16158,Returned
+ORD00774,2024-02-12,Grocery,Snacks,Chennai,14186,Cancelled
+ORD00775,2024-09-19,Home,Curtains,Mumbai,71277,Delivered
+ORD00776,2024-01-29,Fashion,Jacket,Pune,41519,Returned
+ORD00777,2024-11-15,Grocery,Oil,Hyderabad,21912,Delivered
+ORD00778,2024-09-11,Grocery,Oil,Mumbai,57693,Delivered
+ORD00779,2024-11-29,Electronics,Laptop,Delhi,57860,Delivered
+ORD00780,2024-04-28,Home,Bed Sheet,Kolkata,16152,Delivered
+ORD00781,2024-01-21,Fashion,Jacket,Hyderabad,6377,Returned
+ORD00782,2024-01-22,Books,Comics,Delhi,4667,Delivered
+ORD00783,2024-02-25,Home,Curtains,Chennai,38037,Cancelled
+ORD00784,2024-10-29,Fashion,T-Shirt,Chennai,15436,Returned
+ORD00785,2024-02-11,Grocery,Rice,Mumbai,62070,Cancelled
+ORD00786,2024-03-28,Electronics,Smart TV,Pune,39443,Returned
+ORD00787,2024-04-03,Books,Comics,Pune,4424,Cancelled
+ORD00788,2024-04-28,Grocery,Oil,Hyderabad,56691,Cancelled
+ORD00789,2024-01-16,Books,Comics,Delhi,41977,Returned
+ORD00790,2024-11-27,Electronics,Laptop,Mumbai,71639,Cancelled
+ORD00791,2024-03-28,Books,Notebook,Mumbai,52948,Cancelled
+ORD00792,2024-10-04,Home,Bed Sheet,Delhi,78073,Returned
+ORD00793,2024-07-12,Grocery,Sugar,Hyderabad,58411,Delivered
+ORD00794,2024-02-26,Fashion,Shoes,Chennai,78138,Returned
+ORD00795,2024-08-30,Books,Comics,Chennai,13594,Returned
+ORD00796,2024-09-13,Fashion,Jeans,Delhi,8196,Delivered
+ORD00797,2024-03-19,Books,Notebook,Mumbai,46594,Delivered
+ORD00798,2024-12-24,Books,Novel,Bangalore,77686,Returned
+ORD00799,2024-10-15,Fashion,Jeans,Bangalore,56472,Delivered
+ORD00800,2024-02-11,Home,Curtains,Chennai,54683,Delivered
+ORD00801,2024-06-13,Electronics,Laptop,Kolkata,65878,Delivered
+ORD00802,2024-06-05,Books,Novel,Hyderabad,61141,Cancelled
+ORD00803,2024-03-14,Grocery,Rice,Hyderabad,49914,Returned
+ORD00804,2024-02-17,Fashion,Shoes,Chennai,47419,Cancelled
+ORD00805,2024-02-25,Home,Curtains,Chennai,55227,Cancelled
+ORD00806,2024-10-13,Grocery,Sugar,Mumbai,73748,Cancelled
+ORD00807,2024-06-15,Books,Novel,Pune,38304,Returned
+ORD00808,2024-12-03,Electronics,Laptop,Mumbai,22605,Returned
+ORD00809,2024-02-11,Electronics,Smart TV,Hyderabad,48706,Returned
+ORD00810,2024-07-24,Electronics,Laptop,Kolkata,79401,Cancelled
+ORD00811,2024-11-16,Books,Novel,Bangalore,73317,Cancelled
+ORD00812,2024-01-14,Home,Bed Sheet,Kolkata,42383,Cancelled
+ORD00813,2024-09-14,Home,Curtains,Bangalore,69046,Returned
+ORD00814,2024-02-14,Books,Comics,Chennai,61815,Cancelled
+ORD00815,2024-01-20,Fashion,Jeans,Hyderabad,31361,Returned
+ORD00816,2024-03-01,Electronics,Smart TV,Chennai,53312,Delivered
+ORD00817,2024-11-04,Electronics,Mobile,Bangalore,50359,Returned
+ORD00818,2024-01-30,Fashion,T-Shirt,Mumbai,20332,Delivered
+ORD00819,2024-08-31,Grocery,Snacks,Hyderabad,42524,Cancelled
+ORD00820,2024-03-21,Fashion,Shoes,Pune,39877,Delivered
+ORD00821,2024-06-15,Fashion,Shoes,Bangalore,10027,Cancelled
+ORD00822,2024-02-05,Electronics,Mobile,Bangalore,69090,Returned
+ORD00823,2024-06-12,Home,Cookware,Delhi,14738,Delivered
+ORD00824,2024-04-18,Books,Notebook,Delhi,73608,Delivered
+ORD00825,2024-10-25,Grocery,Rice,Mumbai,66021,Returned
+ORD00826,2024-05-31,Books,Notebook,Kolkata,61905,Returned
+ORD00827,2024-05-25,Fashion,Shoes,Chennai,74409,Delivered
+ORD00828,2024-04-24,Books,Novel,Bangalore,41620,Cancelled
+ORD00829,2024-01-11,Fashion,Shoes,Kolkata,35287,Cancelled
+ORD00830,2024-01-24,Grocery,Sugar,Hyderabad,1033,Cancelled
+ORD00831,2024-06-15,Home,Curtains,Kolkata,30866,Delivered
+ORD00832,2024-03-07,Books,Comics,Kolkata,35736,Returned
+ORD00833,2024-01-06,Home,Curtains,Kolkata,6125,Returned
+ORD00834,2024-01-05,Books,Novel,Bangalore,18358,Returned
+ORD00835,2024-12-01,Home,Bed Sheet,Pune,74150,Returned
+ORD00836,2024-05-23,Electronics,Smart TV,Delhi,73606,Delivered
+ORD00837,2024-11-27,Fashion,Shoes,Chennai,69662,Cancelled
+ORD00838,2024-05-13,Fashion,Jeans,Pune,37255,Returned
+ORD00839,2024-02-23,Books,Comics,Pune,57696,Delivered
+ORD00840,2024-12-18,Books,Novel,Bangalore,72119,Cancelled
+ORD00841,2024-10-12,Electronics,Laptop,Kolkata,9082,Returned
+ORD00842,2024-11-24,Books,Comics,Bangalore,14257,Returned
+ORD00843,2024-08-20,Home,Cookware,Pune,22238,Delivered
+ORD00844,2024-06-21,Grocery,Snacks,Pune,33629,Cancelled
+ORD00845,2024-12-06,Electronics,Smart TV,Pune,9255,Returned
+ORD00846,2024-03-15,Grocery,Sugar,Delhi,75305,Returned
+ORD00847,2024-07-18,Grocery,Snacks,Delhi,19037,Delivered
+ORD00848,2024-03-26,Grocery,Rice,Mumbai,26789,Returned
+ORD00849,2024-05-06,Grocery,Snacks,Hyderabad,51958,Returned
+ORD00850,2024-08-16,Fashion,T-Shirt,Mumbai,70774,Delivered
+ORD00851,2024-01-22,Home,Bed Sheet,Bangalore,8208,Returned
+ORD00852,2024-06-12,Electronics,Smart TV,Chennai,3959,Returned
+ORD00853,2024-09-17,Books,Notebook,Delhi,62556,Delivered
+ORD00854,2024-06-12,Grocery,Sugar,Bangalore,22588,Cancelled
+ORD00855,2024-08-12,Grocery,Snacks,Delhi,22023,Cancelled
+ORD00856,2024-08-28,Electronics,Headphones,Delhi,32994,Cancelled
+ORD00857,2024-05-16,Home,Bed Sheet,Mumbai,45637,Cancelled
+ORD00858,2024-12-14,Home,Cookware,Mumbai,54065,Cancelled
+ORD00859,2024-03-21,Home,Cookware,Mumbai,42870,Returned
+ORD00860,2024-07-01,Books,Novel,Hyderabad,39952,Cancelled
+ORD00861,2024-02-11,Books,Novel,Pune,46006,Returned
+ORD00862,2024-04-13,Grocery,Rice,Chennai,56749,Delivered
+ORD00863,2024-07-29,Fashion,Jacket,Bangalore,68532,Returned
+ORD00864,2024-02-25,Home,Cookware,Pune,77644,Delivered
+ORD00865,2024-05-19,Electronics,Laptop,Pune,39840,Returned
+ORD00866,2024-10-13,Grocery,Oil,Pune,940,Delivered
+ORD00867,2024-10-28,Books,Novel,Mumbai,50075,Returned
+ORD00868,2024-03-16,Electronics,Headphones,Pune,79108,Delivered
+ORD00869,2024-07-27,Books,Novel,Delhi,8653,Cancelled
+ORD00870,2024-03-01,Grocery,Oil,Bangalore,57912,Cancelled
+ORD00871,2024-08-20,Grocery,Sugar,Kolkata,7963,Cancelled
+ORD00872,2024-06-03,Home,Curtains,Hyderabad,3776,Returned
+ORD00873,2024-09-26,Fashion,Jeans,Bangalore,3009,Delivered
+ORD00874,2024-09-02,Fashion,Jeans,Hyderabad,50084,Cancelled
+ORD00875,2024-06-16,Fashion,Jeans,Pune,43236,Cancelled
+ORD00876,2024-07-18,Fashion,Shoes,Delhi,51439,Returned
+ORD00877,2024-04-15,Home,Bed Sheet,Delhi,36144,Returned
+ORD00878,2024-07-15,Grocery,Rice,Mumbai,72621,Delivered
+ORD00879,2024-03-25,Books,Comics,Mumbai,74540,Delivered
+ORD00880,2024-02-27,Electronics,Headphones,Kolkata,13597,Cancelled
+ORD00881,2024-02-08,Books,Notebook,Kolkata,52532,Cancelled
+ORD00882,2024-08-22,Books,Comics,Bangalore,11732,Returned
+ORD00883,2024-11-10,Fashion,T-Shirt,Pune,59163,Cancelled
+ORD00884,2024-02-07,Electronics,Smart TV,Kolkata,78676,Delivered
+ORD00885,2024-07-09,Home,Cookware,Mumbai,13806,Returned
+ORD00886,2024-02-02,Books,Novel,Pune,49879,Cancelled
+ORD00887,2024-04-11,Books,Novel,Pune,33535,Returned
+ORD00888,2024-09-17,Grocery,Sugar,Chennai,44087,Cancelled
+ORD00889,2024-10-25,Fashion,Jeans,Pune,15220,Delivered
+ORD00890,2024-08-25,Electronics,Laptop,Delhi,73911,Cancelled
+ORD00891,2024-06-21,Books,Comics,Hyderabad,68272,Cancelled
+ORD00892,2024-04-23,Home,Curtains,Chennai,69003,Delivered
+ORD00893,2024-08-18,Home,Cookware,Kolkata,59128,Cancelled
+ORD00894,2024-02-20,Fashion,Shoes,Chennai,73387,Delivered
+ORD00895,2024-09-26,Home,Bed Sheet,Bangalore,17573,Delivered
+ORD00896,2024-06-23,Grocery,Snacks,Pune,2412,Delivered
+ORD00897,2024-04-23,Grocery,Rice,Bangalore,66283,Cancelled
+ORD00898,2024-01-24,Grocery,Oil,Kolkata,3847,Returned
+ORD00899,2024-05-31,Home,Bed Sheet,Pune,74853,Delivered
+ORD00900,2024-07-07,Home,Cookware,Pune,64339,Delivered
+ORD00901,2024-11-29,Home,Cookware,Mumbai,74391,Returned
+ORD00902,2024-12-05,Grocery,Snacks,Hyderabad,46272,Returned
+ORD00903,2024-01-22,Grocery,Snacks,Bangalore,17828,Cancelled
+ORD00904,2024-08-20,Home,Curtains,Pune,79462,Cancelled
+ORD00905,2024-09-29,Grocery,Snacks,Pune,28422,Returned
+ORD00906,2024-11-19,Fashion,Shoes,Pune,53929,Cancelled
+ORD00907,2024-02-01,Home,Curtains,Chennai,76572,Delivered
+ORD00908,2024-06-12,Electronics,Laptop,Hyderabad,52626,Returned
+ORD00909,2024-01-13,Grocery,Sugar,Bangalore,53026,Returned
+ORD00910,2024-06-24,Fashion,Shoes,Delhi,77868,Returned
+ORD00911,2024-05-13,Fashion,T-Shirt,Chennai,54580,Returned
+ORD00912,2024-11-22,Grocery,Sugar,Pune,79656,Delivered
+ORD00913,2024-11-08,Electronics,Laptop,Mumbai,40092,Cancelled
+ORD00914,2024-11-02,Electronics,Smart TV,Bangalore,37489,Delivered
+ORD00915,2024-08-03,Electronics,Headphones,Delhi,50257,Cancelled
+ORD00916,2024-10-07,Grocery,Rice,Mumbai,856,Cancelled
+ORD00917,2024-12-05,Fashion,Jeans,Kolkata,19752,Cancelled
+ORD00918,2024-04-16,Grocery,Oil,Bangalore,38284,Delivered
+ORD00919,2024-12-09,Electronics,Smart TV,Hyderabad,78935,Returned
+ORD00920,2024-11-20,Home,Bed Sheet,Bangalore,17198,Cancelled
+ORD00921,2024-09-17,Electronics,Laptop,Bangalore,40651,Delivered
+ORD00922,2024-07-03,Home,Curtains,Chennai,4958,Cancelled
+ORD00923,2024-08-08,Electronics,Mobile,Mumbai,18278,Returned
+ORD00924,2024-04-12,Home,Bed Sheet,Bangalore,2206,Delivered
+ORD00925,2024-05-02,Fashion,T-Shirt,Delhi,13246,Returned
+ORD00926,2024-03-06,Electronics,Smart TV,Delhi,53423,Delivered
+ORD00927,2024-01-16,Home,Curtains,Mumbai,8853,Delivered
+ORD00928,2024-04-25,Home,Curtains,Bangalore,68258,Delivered
+ORD00929,2024-03-29,Fashion,Jacket,Bangalore,10748,Returned
+ORD00930,2024-12-07,Electronics,Headphones,Bangalore,48920,Delivered
+ORD00931,2024-11-23,Fashion,Shoes,Bangalore,62413,Cancelled
+ORD00932,2024-06-30,Home,Cookware,Kolkata,37941,Returned
+ORD00933,2024-08-21,Books,Notebook,Kolkata,58247,Delivered
+ORD00934,2024-03-27,Grocery,Oil,Bangalore,8123,Delivered
+ORD00935,2024-09-17,Home,Curtains,Kolkata,46657,Cancelled
+ORD00936,2024-10-06,Electronics,Laptop,Bangalore,66038,Cancelled
+ORD00937,2024-11-24,Electronics,Mobile,Pune,77572,Delivered
+ORD00938,2024-12-22,Books,Notebook,Delhi,51934,Returned
+ORD00939,2024-02-26,Fashion,T-Shirt,Bangalore,70539,Cancelled
+ORD00940,2024-07-04,Grocery,Snacks,Pune,6527,Delivered
+ORD00941,2024-04-05,Fashion,Shoes,Pune,56712,Returned
+ORD00942,2024-05-09,Fashion,Shoes,Chennai,8031,Cancelled
+ORD00943,2024-01-31,Fashion,Shoes,Mumbai,4788,Delivered
+ORD00944,2024-11-21,Electronics,Laptop,Kolkata,30560,Cancelled
+ORD00945,2024-11-01,Fashion,Jacket,Chennai,58028,Returned
+ORD00946,2024-01-23,Fashion,T-Shirt,Kolkata,14098,Returned
+ORD00947,2024-11-07,Books,Comics,Kolkata,16233,Cancelled
+ORD00948,2024-04-19,Books,Novel,Chennai,68088,Delivered
+ORD00949,2024-12-25,Books,Novel,Bangalore,32876,Returned
+ORD00950,2024-12-11,Grocery,Sugar,Bangalore,12821,Cancelled
+ORD00951,2024-04-19,Books,Notebook,Bangalore,40781,Cancelled
+ORD00952,2024-02-25,Fashion,Jeans,Hyderabad,18446,Delivered
+ORD00953,2024-11-22,Home,Cookware,Delhi,60794,Cancelled
+ORD00954,2024-01-27,Fashion,T-Shirt,Delhi,67422,Delivered
+ORD00955,2024-04-13,Electronics,Mobile,Mumbai,44667,Returned
+ORD00956,2024-04-29,Home,Cookware,Hyderabad,60733,Delivered
+ORD00957,2024-04-03,Grocery,Oil,Bangalore,75895,Returned
+ORD00958,2024-11-17,Home,Curtains,Hyderabad,8982,Returned
+ORD00959,2024-07-12,Electronics,Mobile,Mumbai,13213,Delivered
+ORD00960,2024-08-18,Books,Novel,Hyderabad,79044,Returned
+ORD00961,2024-08-14,Fashion,Jeans,Mumbai,78915,Returned
+ORD00962,2024-08-16,Fashion,Jeans,Pune,55841,Returned
+ORD00963,2024-12-01,Books,Comics,Chennai,57186,Cancelled
+ORD00964,2024-08-06,Fashion,Jeans,Hyderabad,64749,Cancelled
+ORD00965,2024-03-06,Fashion,Shoes,Delhi,60022,Cancelled
+ORD00966,2024-04-11,Fashion,Shoes,Bangalore,11361,Delivered
+ORD00967,2024-12-01,Grocery,Sugar,Mumbai,41316,Returned
+ORD00968,2024-08-02,Fashion,Jacket,Bangalore,3355,Cancelled
+ORD00969,2024-05-25,Fashion,T-Shirt,Pune,12741,Delivered
+ORD00970,2024-05-16,Electronics,Headphones,Kolkata,26233,Returned
+ORD00971,2024-05-14,Electronics,Laptop,Hyderabad,39059,Delivered
+ORD00972,2024-01-24,Grocery,Oil,Chennai,51232,Returned
+ORD00973,2024-04-06,Grocery,Rice,Pune,73427,Cancelled
+ORD00974,2024-01-18,Electronics,Mobile,Kolkata,49835,Returned
+ORD00975,2024-09-18,Books,Comics,Mumbai,5358,Cancelled
+ORD00976,2024-09-26,Books,Novel,Pune,14361,Returned
+ORD00977,2024-11-09,Grocery,Oil,Delhi,6987,Delivered
+ORD00978,2024-03-29,Home,Bed Sheet,Hyderabad,29083,Returned
+ORD00979,2024-02-07,Home,Curtains,Bangalore,5168,Delivered
+ORD00980,2024-07-23,Home,Cookware,Bangalore,15662,Cancelled
+ORD00981,2024-12-12,Electronics,Laptop,Kolkata,48672,Returned
+ORD00982,2024-12-15,Books,Comics,Chennai,70404,Cancelled
+ORD00983,2024-09-18,Grocery,Rice,Mumbai,7274,Returned
+ORD00984,2024-05-30,Books,Novel,Mumbai,46006,Returned
+ORD00985,2024-02-01,Grocery,Snacks,Kolkata,59675,Delivered
+ORD00986,2024-09-04,Electronics,Smart TV,Chennai,53292,Delivered
+ORD00987,2024-08-13,Grocery,Snacks,Mumbai,60653,Returned
+ORD00988,2024-03-15,Electronics,Headphones,Delhi,77936,Returned
+ORD00989,2024-03-20,Books,Novel,Hyderabad,39658,Delivered
+ORD00990,2024-10-14,Grocery,Sugar,Delhi,50387,Delivered
+ORD00991,2024-05-13,Grocery,Oil,Bangalore,9623,Delivered
+ORD00992,2024-10-14,Grocery,Rice,Mumbai,10238,Returned
+ORD00993,2024-05-04,Books,Comics,Mumbai,51815,Returned
+ORD00994,2024-03-10,Electronics,Headphones,Bangalore,4937,Cancelled
+ORD00995,2024-07-02,Fashion,Jeans,Mumbai,10802,Returned
+ORD00996,2024-10-13,Electronics,Headphones,Mumbai,42366,Returned
+ORD00997,2024-11-11,Electronics,Headphones,Pune,65557,Cancelled
+ORD00998,2024-05-22,Grocery,Sugar,Pune,51118,Returned
+ORD00999,2024-11-12,Fashion,Shoes,Bangalore,45865,Returned
+ORD01000,2024-09-15,Fashion,Jacket,Kolkata,60279,Cancelled
