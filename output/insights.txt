@@ -1,0 +1,25 @@
+Total Sales: ₹40,221,769.00
+
+Order Status Breakdown:
+order_status
+Returned     352
+Cancelled    329
+Delivered    319
+
+City-wise Sales:
+city
+Mumbai       6523763
+Chennai      5982897
+Bangalore    5934323
+Delhi        5684592
+Kolkata      5511865
+Pune         5362262
+Hyderabad    5222067
+
+Category-wise Sales:
+product_category
+Books          7857974
+Electronics    7600054
+Fashion        7893580
+Grocery        9025144
+Home           7845017
